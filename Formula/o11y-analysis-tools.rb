@@ -5,13 +5,13 @@
 class O11yAnalysisTools < Formula
   desc "Static analysis and testing tools for PromQL-compatible monitoring systems"
   homepage "https://github.com/conallob/o11y-analysis-tools"
-  version "0.0.11"
+  version "0.0.13"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/conallob/o11y-analysis-tools/releases/download/v0.0.11/o11y-analysis-tools_0.0.11_Darwin_x86_64.tar.gz"
-      sha256 "1ada62413e412959be315ee92b9348b69c71fc482c85771d24054af8edcbc82b"
+      url "https://github.com/conallob/o11y-analysis-tools/releases/download/v0.0.13/o11y-analysis-tools_0.0.13_Darwin_x86_64.tar.gz"
+      sha256 "67ff2a397199d077813ce6558ad97525400877215dc1a72cac5c85e7ab42529a"
 
       define_method(:install) do
         bin.install "promql-fmt"
@@ -23,8 +23,8 @@ class O11yAnalysisTools < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/conallob/o11y-analysis-tools/releases/download/v0.0.11/o11y-analysis-tools_0.0.11_Darwin_arm64.tar.gz"
-      sha256 "5752c42f4be919fb88a0887da930047d7baf4bbe22ebe21c4b7ec7c8c4b03864"
+      url "https://github.com/conallob/o11y-analysis-tools/releases/download/v0.0.13/o11y-analysis-tools_0.0.13_Darwin_arm64.tar.gz"
+      sha256 "62b2eb9ce823eb3dec605f189c92f37d67e43ea1f62718d48b87271c2ff1a24f"
 
       define_method(:install) do
         bin.install "promql-fmt"
@@ -39,8 +39,8 @@ class O11yAnalysisTools < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/conallob/o11y-analysis-tools/releases/download/v0.0.11/o11y-analysis-tools_0.0.11_Linux_x86_64.tar.gz"
-      sha256 "1461ebca8dc89261a6e94de1d7a9b42a6cb454165b20f1452c21704943572ae9"
+      url "https://github.com/conallob/o11y-analysis-tools/releases/download/v0.0.13/o11y-analysis-tools_0.0.13_Linux_x86_64.tar.gz"
+      sha256 "a4390e5770f128e87a3141a1f854807d3ed5ca4f35f47fa8a82c2a1392c40a05"
       define_method(:install) do
         bin.install "promql-fmt"
         bin.install "label-check"
@@ -51,8 +51,8 @@ class O11yAnalysisTools < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/conallob/o11y-analysis-tools/releases/download/v0.0.11/o11y-analysis-tools_0.0.11_Linux_arm64.tar.gz"
-      sha256 "bcb2ed10caa4d529ac9a7ab5e12d65a4d9f8c146e61f1ccdb12cb8d9c6b3c1b4"
+      url "https://github.com/conallob/o11y-analysis-tools/releases/download/v0.0.13/o11y-analysis-tools_0.0.13_Linux_arm64.tar.gz"
+      sha256 "510cc894308ef21d40e089c2b355afc9bc768b3d593e7ea08072968c879650a8"
       define_method(:install) do
         bin.install "promql-fmt"
         bin.install "label-check"
