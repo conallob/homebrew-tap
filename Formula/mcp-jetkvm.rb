@@ -5,23 +5,23 @@
 class McpJetkvm < Formula
   desc "MCP server for JetKVM device control, screenshots, and video capture"
   homepage "https://github.com/conallob/mcp-jetkvm"
-  version "0.0.7"
+  version "0.0.8"
   license "BSD-3-Clause"
 
   depends_on "ffmpeg"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/conallob/mcp-jetkvm/releases/download/v0.0.7/mcp-jetkvm_darwin_amd64.tar.gz"
-      sha256 "1f1a8bc809954261c3cb9d79a36ccbbcc3b48f52491f33f8d91286faa15495bd"
+      url "https://github.com/conallob/mcp-jetkvm/releases/download/v0.0.8/mcp-jetkvm_darwin_amd64.tar.gz"
+      sha256 "e38cef7639792d0f7af723b37ed109dfaa5e25744a3693144c43945317472df9"
 
       define_method(:install) do
         bin.install "mcp-jetkvm"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/conallob/mcp-jetkvm/releases/download/v0.0.7/mcp-jetkvm_darwin_arm64.tar.gz"
-      sha256 "cf8f9194ccf9130d12060f6d8b2888ee6fd0038cc02b239490b184d3b9c68b2f"
+      url "https://github.com/conallob/mcp-jetkvm/releases/download/v0.0.8/mcp-jetkvm_darwin_arm64.tar.gz"
+      sha256 "ba3e59c9c2c64b2508faddbd4bc6663a1e0d00b9cded2b2f2db1f7f14e5e67f3"
 
       define_method(:install) do
         bin.install "mcp-jetkvm"
@@ -31,15 +31,15 @@ class McpJetkvm < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/conallob/mcp-jetkvm/releases/download/v0.0.7/mcp-jetkvm_linux_amd64.tar.gz"
-      sha256 "072a574272bd99961e4c2eace4b7e3471ca6089c872bee59ee7fd5891bba7154"
+      url "https://github.com/conallob/mcp-jetkvm/releases/download/v0.0.8/mcp-jetkvm_linux_amd64.tar.gz"
+      sha256 "ed9e8c81995f941bf87c720d56911620323d71792debe71d57b31351c8356d54"
       define_method(:install) do
         bin.install "mcp-jetkvm"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/conallob/mcp-jetkvm/releases/download/v0.0.7/mcp-jetkvm_linux_arm64.tar.gz"
-      sha256 "39d005e0e41ddd6259bbffaffa185d1200dde1518ed86018d330c75eb19d63d3"
+      url "https://github.com/conallob/mcp-jetkvm/releases/download/v0.0.8/mcp-jetkvm_linux_arm64.tar.gz"
+      sha256 "17453df0c0b08df492e08ad75f49566bef8246225e417a62237edb9419fb5ef7"
       define_method(:install) do
         bin.install "mcp-jetkvm"
       end
